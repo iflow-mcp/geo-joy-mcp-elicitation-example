@@ -1,0 +1,4 @@
+[2026-01-22 02:32:37] [START] 开始处理项目1358
+[2026-01-22 02:32:47] [INFO] 项目类型: Python, 传输协议: streamable-http
+[2026-01-22 02:33:22] [INFO] 包名已保存: iflow-mcp_geo-joy_mcp-elicitation-example
+[2026-01-22 02:35:30] [SUCCESS] 本地测试成功，发现1个工具: book_table

@@ -1,5 +1,5 @@
 [project]
-name = "mcp-elicitation-example"
+name = "iflow-mcp_geo-joy_mcp-elicitation-example"
 version = "0.1.0"
 description = "MCP elicitation demo - interactive table booking system"
 readme = "README.md"
@@ -10,5 +10,7 @@ dependencies = [
 authors = [
     { name = "Geo Joy", email = "breachguru@gmail.com" },
 ]
+[project.scripts]
+elicitation-server = "elicitation_server:main"
 [tool.uv.sources]
 mcp = { git = "https://github.com/modelcontextprotocol/python-sdk.git" }
